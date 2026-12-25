@@ -1,4 +1,4 @@
-<a href='https://deszcz.atabook.org/?page=1' target='_blank'><img src='atabook.png' alt='or to visit my Atabook' width='220'></a>
+<p align='center'><a href='https://deszcz.atabook.org/?page=1' target='_blank'><img src='atabook.png' alt='or to visit my Atabook' width='220'></a></p>
 <hr>
 <p align="left">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31hbbuur4dntt5fnmipkdhzu5xvy&redirect=true">
